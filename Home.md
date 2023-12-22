@@ -84,8 +84,8 @@ Don't forget to give the project a star! Thanks again!
         </a>
 </td>
 <td align="center">
-        <a href="https://github.com/Alierenkayhan">
-            <img src="https://avatars.githubusercontent.com/u/32596425?v=4" width="100;" alt="EmreYıldırım"/>
+        <a href="https://github.com/emreyildirim99">
+            <img src="https://avatars.githubusercontent.com/u/44210684?v=4" width="100;" alt="EmreYıldırım"/>
             <br />
             <sub><b>Emre Yıldırım</b></sub>
         </a>
@@ -97,7 +97,7 @@ Don't forget to give the project a star! Thanks again!
 
 If you have any feedback, please contact us at 
 * Ali Eren Kayhan -> a.erenkayhan@gmail.com
-* Emre Yıldırım -> 
+* Emre Yıldırım -> https://github.com/emreyildirim99
 
 Project Link
 
