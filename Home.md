@@ -108,4 +108,16 @@ Project Link
 * https://github.com/othneildrew/Best-README-Template
 * https://github.com/alexandresanlim/Badges4-README.md-Profile
 * https://shields.io/
-* https://www.kaggle.com/datasets/iamsouravbanerjee/heart-attack-prediction-dataset/data
+* The dataset is obtained from https://www.kaggle.com/datasets/bharath011/heart-disease-classification-dataset/data on December 27, 2023.
+* Sozan S. Maghdid , Tarik A. Rashid. (2023).Heart Disease Classification Dataset (V2 ed.). https://www.kaggle.com/datasets/bharath011/heart-disease-classification-dataset/data
+* ggplot2: Hadley Wickham (2016). ggplot2: Elegant Graphics for Data Analysis. Springer-Verlag New York. ISBN 978-3-319-24277-4.
+* shiny: Winston Chang, Joe Cheng, JJ Allaire, Yihui Xie and Jonathan McPherson (2021). shiny: Web Application Framework for R. R package version 1.6.0.
+* e1071: David Meyer, Evgenia Dimitriadou, Kurt Hornik, Andreas Weingessel (2019). e1071: Misc Functions of the Department of Statistics, Probability Theory Group (Formerly: E1071), TU Wien. R package version 1.7-6.
+* plotly: Carson Sievert (2021). plotly for R. R package version 4.10.0.
+* caret: Max Kuhn (2021). caret: Classification and Regression Training. R package version 6.0-90.
+* class: Original by Brian Ripley. Modernized and modified by Kurt Hornik & Albrecht Gebhardt (2019). class: Functions for Classification. R package version 7.3-15.
+* C50: Original by Ross Quinlan. Modernized and maintained by Thomas B??hler, Torsten Hothorn, Kurt Hornik, Lars Kuhnt and Gero Szepannek. (2021). C50: C5.0 Decision Trees and Rule-Based Models. R package version 0.1.3.
+* party: Torsten Hothorn, Kurt Hornik, Achim Zeileis (2006). Unbiased Recursive Partitioning: A Conditional Inference Framework. Journal of Computational and Graphical Statistics 15(3), 651-674. DOI 10.1198/106186006X133933.
+* partykit: Torsten Hothorn, Achim Zeileis (2015). partykit: A Modular Toolkit for Recursive Partytioning in R. Journal of Machine Learning Research 16(1), 390-393.
+* forecast: Hyndman, R. J., & Athanasopoulos, G. (2021). forecast: Forecasting functions for time series and linear models. R package version 8.15. R Foundation for Statistical Computing.
+* shinyapps.io
