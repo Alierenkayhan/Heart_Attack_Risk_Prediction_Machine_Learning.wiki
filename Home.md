@@ -53,7 +53,7 @@
 
 You can see the product by visiting this page
  
-[<img src="https://img.shields.io/badge/Demolink-38B2AC?style=for-the-badge&logo=demolink&logoColor=white" /> ](https://Heart_Attack_Risk_Prediction_Machine_Learning-alierenkayhan.vercel.app/)  
+[<img src="https://img.shields.io/badge/Demolink-38B2AC?style=for-the-badge&logo=demolink&logoColor=white" /> ](https://alierenkayhan.shinyapps.io/HeartAttackRiskPrediction2023/)  
   
 ## 📝 License
 
